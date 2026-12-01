@@ -232,7 +232,7 @@ Próximo passo: o usuário compara com a v5.4 e decide qual linha seguir.
 ## Como retomar numa nova sessão
 
 1. Faça checkout da branch: `claude/mastercard-analytics-video-experimento` (v7) ou `claude/mastercard-analytics-video-4cof1t` (v5.4).
-2. Leia este arquivo, o `README.md` (arquitetura e contrato de tela) e o `STORYLINE.md`.
+2. Leia este arquivo, o `README.md` da pasta do projeto (arquitetura e contrato de tela) e o `STORYLINE.md`.
 3. Continue a partir do primeiro item não marcado. Os parâmetros ficam em `src/01-config.js`; o kit de tela, em `src/14-v7.js`.
 4. Rode `./build.sh`, depois `node tools/read_check.js`, e verifique o render da duração inteira sem exceções.
    - Os MP3 não estão no Git (`musica/`). Se não estiverem na máquina, peça os arquivos ao usuário ou extraia-os do HTML publicado.

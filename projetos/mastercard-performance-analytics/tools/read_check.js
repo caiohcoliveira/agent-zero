@@ -2,11 +2,11 @@
    Para cada texto essencial de cada cena: tempo parado na tela × tempo necessário
    (palavras / 2,5 por segundo + 2,5 s quando há um visual novo para interpretar).
    Textos que entram juntos (até 0,8 s de diferença) somam as palavras.
-   Uso: node tools/read_check.js [performance-analytics.html]   (precisa do Playwright) */
+   Uso: node tools/read_check.js [apresentacao/performance-analytics.html]   (precisa do Playwright) */
 const path = require('path');
 const { chromium } = require('playwright');
 (async () => {
-  const file = path.resolve(process.argv[2] || path.join(__dirname, '..', 'performance-analytics.html'));
+  const file = path.resolve(process.argv[2] || path.join(__dirname, '..', 'apresentacao', 'performance-analytics.html'));
   const b = await chromium.launch(), p = await b.newPage();
   await p.goto('file://' + file); await p.waitForTimeout(500);
   const rows = await p.evaluate(() => window.__read());

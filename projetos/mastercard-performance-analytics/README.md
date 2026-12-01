@@ -66,12 +66,12 @@ O visual é uma animação híbrida 2D/3D com acabamento pintado, no espírito d
 
 **Teste do roteiro v7:** assistir sem som e sem ajuda precisa bastar. Em qualquer pausa dá para reconhecer o problema, o método, o resultado e a base da comparação.
 
-- **Arquivos finais (v7.19), na mesma pasta:**
-  - [`performance-analytics.html`](performance-analytics.html): 1920×1080, 100% offline, com os dados e a programação das animações;
-  - [`sources.js`](sources.js): as músicas e as grades de batida;
+- **Arquivos finais (v7.19), juntos na pasta [`apresentacao/`](apresentacao/):**
+  - [`performance-analytics.html`](apresentacao/performance-analytics.html): 1920×1080, 100% offline, com os dados e a programação das animações;
+  - [`sources.js`](apresentacao/sources.js): as músicas e as grades de batida;
   - `dashboard-fraude.png`.
-- **Roteiro:** [`STORYLINE.md`](STORYLINE.md) (v7).
-- **Checkpoint de retomada:** [`PROGRESS.md`](PROGRESS.md).
+- **Roteiro:** [`docs/STORYLINE.md`](docs/STORYLINE.md) (v7).
+- **Checkpoint de retomada:** [`docs/PROGRESS.md`](docs/PROGRESS.md).
 
 ## O contrato de cada tela
 
@@ -246,6 +246,9 @@ Os números e resultados vêm de um JSON embutido no topo do HTML, no bloco `<sc
 ## Arquitetura
 
 ```
+apresentacao/      ★ a entrega: performance-analytics.html + sources.js + dashboard-fraude.png (sempre juntos)
+docs/              STORYLINE.md (roteiro) e PROGRESS.md (checkpoint de retomada)
+musica/            faixas avulsas, fora do Git (veja .gitignore)
 src/
   00-head.html     HTML + CSS, bloco de dados (pa-data) e blocos de música
   01-config.js     ★ CONFIG: plays, cenas casadas aos compassos, conversas, textos (estações, capítulos, missão, futuro, métodos da 03)
@@ -270,8 +273,9 @@ src/
   23-scale.js      estações 05 e 06, cartazes 04–06 e Conversa 2
   24-final.js      estação 07, letreiro final (com "Tudo se resume a Analytics"), cartaz 07 e encerramento
   90-player.js     modo apresentação (HUD depois da pintura; interface das conversas por cima, sem pintura)
+  legacy/          cenas das versões antigas (fora do build)
 data/presentation.json
-tools/build.py       monta o HTML (python3; ffmpeg para as músicas)
+tools/build.py       monta apresentacao/ (python3; ffmpeg para as músicas)
 tools/edit_music.py  remonta funk e Technology (numpy, scipy e ffmpeg)
 tools/remix.py       versão animada das 3 faixas: bateria, risers, drops, sidechain, graves (numpy, scipy e ffmpeg)
 tools/music.py       analisa as músicas (librosa)

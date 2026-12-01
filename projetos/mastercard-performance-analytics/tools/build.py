@@ -9,7 +9,7 @@ Junta src/00-head.html + JSON de dados + src/[0-9][0-9]-*.js (menos 07-beats.js,
 - Músicas: musica/parte1.mp3, parte2.mp3, parte3.mp3 (ElevenLabs, tools/eleven_fit.py; fora do Git), recodificadas a
   128 kbps. Sem elas, usa a trilha Pixabay (musica/<id>-mix.mp3); sem a pasta musica/, reaproveita as do sources.js atual.
 - Música das conversas: só quando pedida (PA_PAUSA=arquivo, ou musica/pausa.mp3 existindo); nunca é reaproveitada.
-Uso: python3 tools/build.py [dados.json] [saida.html]   (sem saída: performance-analytics.html na pasta do projeto)
+Uso: python3 tools/build.py [dados.json] [saida.html]   (sem saída: apresentacao/performance-analytics.html)
      O sources.js sai na mesma pasta do HTML.
 """
 import base64
@@ -21,7 +21,7 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / 'performance-analytics.html'
+OUT = ROOT / 'apresentacao' / 'performance-analytics.html'   # a entrega (HTML + sources.js + imagem) fica em apresentacao/
 SOURCES = 'sources.js'
 MUSIC_IDS = ['funk', 'tech', 'piano', 'pausa']
 ELEVEN = {'funk': 'parte1.mp3', 'tech': 'parte2.mp3', 'piano': 'parte3.mp3',   # v7.4: músicas geradas na ElevenLabs
