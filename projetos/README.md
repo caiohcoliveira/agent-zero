@@ -4,7 +4,7 @@ Cada projeto deste repositório fica numa pasta própria aqui dentro, independen
 
 | Projeto | O que é | Entrega |
 |---|---|---|
-| [`mastercard-performance-analytics/`](mastercard-performance-analytics/) | Vídeo executivo animado "A Linha" (Performance Analytics), em HTML offline | [`apresentacao/`](mastercard-performance-analytics/apresentacao/) |
+| [`video-mastercard-pa/`](video-mastercard-pa/) | Vídeo Mastercard PA: vídeo executivo animado "A Linha" (Performance Analytics), em HTML offline | [`apresentacao/`](video-mastercard-pa/apresentacao/) |
 
 ## Como criar um projeto novo
 

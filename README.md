@@ -1,4 +1,4 @@
-> **Projetos neste repositório:** além do Agent Zero, a pasta [`projetos/`](projetos/) guarda projetos independentes, um por pasta (por exemplo, o vídeo [`mastercard-performance-analytics`](projetos/mastercard-performance-analytics/)).
+> **Projetos neste repositório:** além do Agent Zero, a pasta [`projetos/`](projetos/) guarda projetos independentes, um por pasta (por exemplo, o vídeo [`video-mastercard-pa`](projetos/video-mastercard-pa/)).
 
 # Agent Zero
 
