@@ -5,6 +5,7 @@ Cada projeto deste repositório fica numa pasta própria aqui dentro, independen
 | Projeto | O que é | Entrega |
 |---|---|---|
 | [`video-mastercard-pa/`](video-mastercard-pa/) | Vídeo Mastercard PA: vídeo executivo animado "A Linha" (Performance Analytics), em HTML offline | [`apresentacao/`](video-mastercard-pa/apresentacao/) |
+| [`apresentacao-embeddings/`](apresentacao-embeddings/) | Apresentação semivídeo sobre embeddings: slides com animações em loop infinito | [`apresentacao/`](apresentacao-embeddings/apresentacao/) |
 
 ## Como criar um projeto novo
 
